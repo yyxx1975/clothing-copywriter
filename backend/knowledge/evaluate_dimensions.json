@@ -1,0 +1,7 @@
+[
+  {"id": "creativity", "name": "创意性", "desc": "文案是否有新意，避免套路化表达"},
+  {"id": "authenticity", "name": "真实感", "desc": "语气像不像真人店员推荐，是否自然亲切"},
+  {"id": "persuasion", "name": "营销力", "desc": "有没有让人想买的冲动，优惠信息是否突出"},
+  {"id": "completeness", "name": "完整度", "desc": "店铺名、地址、活动等信息是否自然融入"},
+  {"id": "style_match", "name": "风格匹配", "desc": "是否符合所选文案风格（小红书/详情页/促销）"}
+]
